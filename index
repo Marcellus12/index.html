@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zagreb Gig Calendar</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; color: #333; max-width: 600px; margin: 40px auto; padding: 0 20px; text-align: center; }
+        .button { display: inline-block; background: #007AFF; color: white; padding: 12px 24px; text-decoration: none; border-radius: 8px; font-weight: bold; margin: 10px; }
+        .secondary { background: #5856D6; }
+        code { background: #f4f4f4; padding: 5px; border-radius: 4px; font-size: 0.9em; }
+    </style>
+</head>
+<body>
+    <h1>Zagreb Gig Calendar 🎸</h1>
+    <p>Automatically updated daily from Songkick. <br>Follow every concert in Zagreb directly in your calendar.</p>
+    
+    <a href="zagreb_gigs.ics" class="button">Download .ics File</a>
+    
+    <hr>
+    <h3>How to Subscribe</h3>
+    <p>Copy this link to your calendar app (Google, Apple, Outlook):</p>
+    <code>https://marcellus12.github.io/zg_concerts/zagreb_gigs.ics</code>
+</body>
+</html>
