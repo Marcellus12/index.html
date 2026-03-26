@@ -3,23 +3,50 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Zagreb Gig Calendar</title>
+    <title>Zagreb Gig Calendar 🎸</title>
     <style>
-        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; color: #333; max-width: 600px; margin: 40px auto; padding: 0 20px; text-align: center; }
-        .button { display: inline-block; background: #007AFF; color: white; padding: 12px 24px; text-decoration: none; border-radius: 8px; font-weight: bold; margin: 10px; }
-        .secondary { background: #5856D6; }
-        code { background: #f4f4f4; padding: 5px; border-radius: 4px; font-size: 0.9em; }
+        body { font-family: -apple-system, system-ui, sans-serif; line-height: 1.6; color: #333; max-width: 700px; margin: 40px auto; padding: 20px; background-color: #f9f9f9; }
+        .card { background: white; padding: 30px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); text-align: center; }
+        h1 { margin-top: 0; color: #1d1d1f; }
+        .button { display: inline-block; background: #007AFF; color: white; padding: 14px 28px; text-decoration: none; border-radius: 10px; font-weight: bold; margin: 20px 0; transition: transform 0.2s; }
+        .button:hover { transform: scale(1.05); background: #0063cc; }
+        .instructions { text-align: left; background: #f1f1f2; padding: 20px; border-radius: 8px; margin-top: 30px; }
+        code { background: #e0e0e0; padding: 4px 8px; border-radius: 4px; font-family: monospace; font-size: 0.9em; word-break: break-all; }
+        .step { margin-bottom: 15px; }
     </style>
 </head>
 <body>
-    <h1>Zagreb Gig Calendar 🎸</h1>
-    <p>Automatically updated daily from Songkick. <br>Follow every concert in Zagreb directly in your calendar.</p>
-    
-    <a href="zagreb_gigs.ics" class="button">Download .ics File</a>
-    
-    <hr>
-    <h3>How to Subscribe</h3>
-    <p>Copy this link to your calendar app (Google, Apple, Outlook):</p>
-    <code>https://marcellus12.github.io/zg_concerts/zagreb_gigs.ics</code>
+    <div class="card">
+        <h1>Zagreb Gig Calendar 🎸</h1>
+        <p>Live concert feeds for Zagreb, updated daily from Songkick.</p>
+        
+        <a href="zagreb_gigs.ics" class="button">Direct Download (.ics)</a>
+
+        <div class="instructions">
+            <h3>📅 How to Subscribe (Automatic Updates)</h3>
+            <p>Don't just download it—subscribe so new concerts appear automatically!</p>
+            
+            <div class="step">
+                <strong>Google Calendar:</strong><br>
+                1. Open <a href="https://calendar.google.com" target="_blank">Google Calendar</a> on desktop.<br>
+                2. Click the <strong>+</strong> next to "Other calendars" (left sidebar).<br>
+                3. Select <strong>"From URL"</strong>.<br>
+                4. Paste this link:<br>
+                <code>https://marcellus12.github.io/zg_concerts/zagreb_gigs.ics</code>
+            </div>
+
+            <div class="step">
+                <strong>iPhone / Apple Calendar:</strong><br>
+                1. Open <strong>Settings</strong> > <strong>Calendar</strong>.<br>
+                2. Tap <strong>Accounts</strong> > <strong>Add Account</strong> > <strong>Other</strong>.<br>
+                3. Tap <strong>Add Subscribed Calendar</strong>.<br>
+                4. Paste the link above.
+            </div>
+        </div>
+        
+        <p style="margin-top:20px; font-size: 0.8em; color: #888;">
+            Data synced twice daily. <a href="events.csv" style="color: #007AFF;">View raw CSV data</a>
+        </p>
+    </div>
 </body>
 </html>
